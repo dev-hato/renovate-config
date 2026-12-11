@@ -5,6 +5,6 @@
     "lint": "renovate-config-validator --no-global --strict ../../default.json ../../renovate.json"
   },
   "devDependencies": {
-    "renovate": "45.15.2"
+    "renovate": "45.15.3"
   }
 }
