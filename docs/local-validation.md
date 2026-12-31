@@ -1,7 +1,7 @@
 # ローカルでの検証
 
-[.node-version](../.node-version)に記載されたNode.jsと、同梱版のnpmを使う。
-リポジトリのルートで依存関係を導入し、検証する。
+[共通設定](../README.md)と文書の検証には、[.node-version](../.node-version)で指定したNode.jsと同梱のnpmを使う。
+[.npmrc](../.npmrc)のレジストリに接続できる環境で、リポジトリのルートから実行する。
 
 ```sh
 npm ci
@@ -10,7 +10,6 @@ npm run lint
 ```
 
 `npm run lint`はRenovateの設定検証とtextlintを順番に実行する。
-失敗した場合は、表示された箇所を修正して再実行する。
 
 ## 検証を個別に実行する
 
