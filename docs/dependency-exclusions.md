@@ -5,7 +5,7 @@
 ## npm
 
 [default.json](../default.json)の`ignoreDeps`で、npmの単独更新を無効にしている。
-この設定は共通プリセットを利用するリポジトリにも適用される。
+この設定は[共通プリセット](../README.md)を利用するリポジトリにも適用される。
 
 [導入時の PR #437](https://github.com/dev-hato/renovate-config/pull/437)では、npmのバージョンがNode.jsに依存することを理由に除外した。
 Node.jsの同梱版を使うため、Node.jsの更新を通じてnpmも更新する方針となる。
